@@ -39,7 +39,7 @@ Tile[] tiles = new Tile[9];
         screen.setAlignment(Pos.CENTER);
 
         //Title and status labels
-        Label title = new Label("Shut the Box");
+        Label title = new Label("Shut the Box V2.0");
         Font bigFont = Font.font("Arial", 20);
         title.setFont(bigFont);
 
